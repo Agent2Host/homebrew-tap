@@ -1,26 +1,26 @@
 class A2h < Formula
   desc "Register an Agent System and run a Named Agent on Claude Code, Kiro, or Codex"
   homepage "https://github.com/agent2host/agent2host"
-  version "0.1.0-alpha.1"
+  version "0.1.0-alpha.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.1/a2h-v0.1.0-alpha.1-darwin-arm64.tar.gz"
-      sha256 "0a037db52a8f02156f9c81c86e8b285f2043c572d24d5d6879656317ff09af0c"
+      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.2/a2h-v0.1.0-alpha.2-darwin-arm64.tar.gz"
+      sha256 "6eac965917cfbf0cba1bbf39797eb3b400da014c01966526f0be9796285f624f"
     else
-      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.1/a2h-v0.1.0-alpha.1-darwin-amd64.tar.gz"
-      sha256 "c6d2c9d7c197f2f2d5f4d3a58517a43df7f572af79f7a757fccd5a3bf494dbfa"
+      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.2/a2h-v0.1.0-alpha.2-darwin-amd64.tar.gz"
+      sha256 "a10bbf9868c5529ca93abc06976c67718c045d28440b42490e438a3703c4a802"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.1/a2h-v0.1.0-alpha.1-linux-arm64.tar.gz"
-      sha256 "8c90cc5f9718795702ef9f5460b426a9a6b891836edd7209d48a0e2de134ebeb"
+      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.2/a2h-v0.1.0-alpha.2-linux-arm64.tar.gz"
+      sha256 "a199b30d1b11ceab059361e924a9a73a8457b01d7eaf4367d7274f54e1e7ab8a"
     else
-      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.1/a2h-v0.1.0-alpha.1-linux-amd64.tar.gz"
-      sha256 "16bfec35721200cc0b8ae8df00a869fa7384c9ce443de86e0a79263747c8b45c"
+      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.2/a2h-v0.1.0-alpha.2-linux-amd64.tar.gz"
+      sha256 "3bda6ed803cc907c8b7bd4d5873c54f96166d4e914d730de2649d348fbf0f2d6"
     end
   end
 
