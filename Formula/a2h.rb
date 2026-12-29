@@ -1,26 +1,26 @@
 class A2h < Formula
-  desc "Register an Agent System and run a Named Agent on Claude Code, Kiro, or Codex"
+  desc "Register an Agent System and run a Named Agent on Claude Code, Kiro, Codex, or Antigravity CLI"
   homepage "https://github.com/agent2host/agent2host"
-  version "0.1.0-alpha.4"
+  version "0.1.0-alpha.5"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.4/a2h-v0.1.0-alpha.4-darwin-arm64.tar.gz"
-      sha256 "b55b5491b261660368e1300f85419d0e9a55b3d9ceae2d4ac6d52e9bc680ca6a"
+      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.5/a2h-v0.1.0-alpha.5-darwin-arm64.tar.gz"
+      sha256 "217f5fda96de09aeb1f3b9cd356a167ab0f9c7670297d61753cf30840d04a621"
     else
-      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.4/a2h-v0.1.0-alpha.4-darwin-amd64.tar.gz"
-      sha256 "9f25688b39bda9ec4a085233e058c4efcc485a466eb3af3b47b02ace2ea282f6"
+      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.5/a2h-v0.1.0-alpha.5-darwin-amd64.tar.gz"
+      sha256 "72cd694ad7f1ee2999d8ef2d5aa20f5f94d63650fb2af15577d0017865640390"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.4/a2h-v0.1.0-alpha.4-linux-arm64.tar.gz"
-      sha256 "6c29297f93c508b6c9edc21fa97d51384559eb3ca037b6aa42d51760e90c45de"
+      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.5/a2h-v0.1.0-alpha.5-linux-arm64.tar.gz"
+      sha256 "1d98099902090e26de852d09455c9dca737fbf5cc72cfe3c3bd0dc4a7a3e414f"
     else
-      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.4/a2h-v0.1.0-alpha.4-linux-amd64.tar.gz"
-      sha256 "8a0bd3c88d892a891e4d3bbe8f360613ad0808193894c870543d70ef6654dc27"
+      url "https://github.com/agent2host/agent2host/releases/download/v0.1.0-alpha.5/a2h-v0.1.0-alpha.5-linux-amd64.tar.gz"
+      sha256 "4cd785036806f57acb92630a2b54787d30f954a82737db8820351ce12e7052f0"
     end
   end
 
